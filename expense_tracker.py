@@ -24,23 +24,6 @@ def show_total():
     total = sum(item["amount"] for item in expenses)
     print(f"Total: {total:.2f}")
 
-def delete_expense():
-    if not expenses:
-        print("Aucune depense a supprimer.")
-        return
-    for number, expense in enumerate(expenses, start=1):
-        print(f"{number}. {expense['description']}")
-    choice = input("Numero de la depense a supprimer: ")
-    if not choice.isdigit():
-        print("Numero de depense invalide.")
-        return
-    index = int(choice) - 1
-    if 0 <= index < len(expenses):
-        removed = expenses.pop(index)
-        print(f"Supprime : {removed['description']}")
-    else:
-        print("Numero de depense invalide.")
-
 
 def main():
     while True:
