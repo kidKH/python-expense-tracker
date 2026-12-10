@@ -58,7 +58,8 @@ def main():
         print("2. Afficher les depenses")
         print("3. Afficher le total")
         print("4. Quitter")
-        print("5. Afficher la moyenne")
+        print("5. supprimer une depense")
+        print("6. Afficher la moyenne")
         choice = input("Votre choix : ")
 
         if choice == "1":
@@ -71,6 +72,8 @@ def main():
             print("Au revoir !")
             break
         elif choice == "5":
+            delete_expense()
+        elif choice == "6":
             show_average()
         else:
             print("Choix invalide.")
